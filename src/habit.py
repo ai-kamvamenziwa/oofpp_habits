@@ -2,6 +2,9 @@
 from datetime import datetime
 
 class Habit:
+    """
+    Represents a habit with a defined periodicity
+    """
     def __init__(self, name: str, periodicity: str):
         self.name = name
         self.periodicity = periodicity.lower() # daily or weekly
