@@ -1,6 +1,23 @@
-venv/
+# Python byte code and caches
 __pycache__/
-*.pyc 
-*.pyo
-.env
-data/*.db
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+
+# Personal habit data (created on first run, not part of the source code)
+data/habits.json
+data/*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
